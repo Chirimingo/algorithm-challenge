@@ -1,6 +1,7 @@
 # 2622. Cache With Time Limit
 
-- **Número:** Problema del reto de la semana 2 (número 1 de la semana).
+- **Número oficial en LeetCode:** 2622
+- **Número dentro del reto:** Semana 2, problema 01
 - **URL:** https://leetcode.com/problems/cache-with-time-limit/
 - **Nivel:** Medium
 - **Lenguaje:** JavaScript
@@ -27,7 +28,7 @@ Elegí `Map` porque permite buscar y sobrescribir claves en tiempo constante.
 
 - `set`: O(1), una búsqueda y una escritura en el `Map`.
 - `get`: O(1), una búsqueda.
-- `count`: O(n), donde n es el número de claves guardadas, porque hay que revisar cada una.
+- `count`: O(n), donde n es el número de claves guardadas, porque hay que revisar cada una en cada llamada.
 
 ## Complejidad espacial
 
@@ -40,12 +41,15 @@ O(n), donde n es el número de claves guardadas. Cada clave ocupa un objeto con 
 
 ## Reflexión breve
 
-La principal dificultad fue entender cuándo una clave está "activa", sobre todo al sobrescribirla. Aprendí que no hace falta borrar las claves expiradas al momento: basta con comparar la hora de expiración cuando se consulta.
+La principal dificultad fue entender cuándo una clave está "activa", sobre todo al sobrescribirla: `set` debe devolver `true` solo si la clave seguía vigente. También aprendí que no hace falta borrar las claves expiradas al momento; basta con comparar la hora de expiración cuando se consulta.
 
 ## Evidencia y trazabilidad
 
-- Resultado Accepted: pendiente (captura en `evidencias/accepted.png`).
-- Identificación del usuario: pendiente (captura en `evidencias/usuario-o-envio.png`).
-- Commit: pendiente (SHA y enlace).
-- Fecha y hora del Accepted: pendiente (hora de Guatemala, UTC-6).
-- Fecha y hora del commit: pendiente (hora de Guatemala, UTC-6).
+- **Resultado Accepted:** 10 / 10 casos de prueba aprobados. Runtime 54 ms, memoria 56.10 MB.
+- **Fecha y hora del Accepted:** 3 de diciembre de 2026, 14:13 (hora de Guatemala, UTC-6).
+- **Enlace del envío:** https://leetcode.com/problems/cache-with-time-limit/submissions/2208905298/
+- **Capturas:** `evidencias/accepted.png` (resultado) y `evidencias/usuario-o-envio.png` (usuario MarcoSamayoa).
+- **Commit de la solución:** `df0d8efb56a9429ade2a93c0e8ba486d356fab07`
+  - Enlace: https://github.com/Chirimingo/algorithm-challenge/commit/df0d8efb56a9429ade2a93c0e8ba486d356fab07
+  - Fecha y hora del commit: 3 de diciembre de 2026, 13:55:41 (hora de Guatemala, UTC-6).
+- **Nota sobre el orden:** el commit se registró antes del envío Accepted mostrado en la captura. El código de `solucion.js` es el mismo que se aceptó en LeetCode.
