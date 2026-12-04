@@ -50,5 +50,5 @@ La principal dificultad fue entender que el sentido alterna por columna, no por 
 - **Fecha y hora del Accepted:** 3 de diciembre de 2026, 22:30 (hora de Guatemala, UTC-6).
 - **Enlace del envío:** pendiente (agrégalo desde la pestaña Submissions).
 - **Capturas:** `evidencias/accepted.png` (resultado, usuario MarcoSamayoa y código del envío).
-- **Commit de la solución:** pendiente (SHA y enlace al hacer el commit).
-- **Fecha y hora del commit:** pendiente (hora de Guatemala, UTC-6).
+- **Commit de la solución:** `f6ecb099124429f4ca374772a1f62bd7d7ccca10` (https://github.com/Chirimingo/algorithm-challenge/commit/f6ecb099124429f4ca374772a1f62bd7d7ccca10)
+- **Fecha y hora del commit:** 3 de diciembre de 2026, 22:38:49 (hora de Guatemala, UTC-6).
