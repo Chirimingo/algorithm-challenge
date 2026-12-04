@@ -97,7 +97,7 @@ La principal dificultad fue entender que la profundidad se cuenta desde el arreg
 
 - **Resultado Accepted:** 84 / 84 casos de prueba aprobados. Runtime (anótalo de la captura).
 - **Fecha y hora del Accepted:** 3 de diciembre de 2026, HORA_ACCEPTED (hora de Guatemala, UTC-6).
-- **Enlace del envío:** pendiente (agrégalo desde la pestaña Submissions).
 - **Capturas:** `evidencias/accepted.png` (resultado y usuario MarcoSamayoa).
-- **Commit de la solución:** pendiente (SHA y enlace al hacer el commit).
-- **Fecha y hora del commit:** pendiente (hora de Guatemala, UTC-6).
+- **Enlace del envío:** https://leetcode.com/problems/flatten-deeply-nested-array/submissions/NÚMERO/
+- **Commit de la solución:** `b6cba0c33fc5a8502603393d1831d106d539c642` (https://github.com/Chirimingo/algorithm-challenge/commit/b6cba0c33fc5a8502603393d1831d106d539c642)
+- **Fecha y hora del commit:** 3 de diciembre de 2026, 23:03:06 (hora de Guatemala, UTC-6).
