@@ -48,5 +48,6 @@ La principal dificultad fue entender por qué `instanceof` no servía para el ca
 - **Fecha y hora del Accepted:** 3 de diciembre de 2026, 15:26 (hora de Guatemala, UTC-6).
 - **Enlace del envío:** https://leetcode.com/problems/check-if-object-instance-of-class/submissions/2208925757/
 - **Capturas:** `evidencias/accepted.png` (resultado y usuario MarcoSamayoa).
-- **Commit de la solución:** pendiente (SHA y enlace al hacer el commit).
-- **Fecha y hora del commit:** pendiente (hora de Guatemala, UTC-6).
+- **Commit de la solución:** `0f1320a42f2c01183ca42a3775348463aae185b5` (https://github.com/Chirimingo/algorithm-challenge/commit/0f1320a42f2c01183ca42a3775348463aae185b5)
+- **Fecha y hora del commit:** 3 de diciembre de 2026, 15:44:36 (hora de Guatemala, UTC-6).- 
+**Fecha y hora del commit:** pendiente (hora de Guatemala, UTC-6).
