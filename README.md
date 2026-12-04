@@ -7,6 +7,8 @@
 
 ## Resoluciones
 
+## Resoluciones
+
 | Semana | Nº | Problema | Dificultad | Enlace al problema | Envío Accepted | Fecha de resolución | Commit |
 |---|---|---|---|---|---|---|---|
 | 2 | 01 | 2622. Cache With Time Limit | Medium | https://leetcode.com/problems/cache-with-time-limit/ | https://leetcode.com/problems/cache-with-time-limit/submissions/2208905298/ | 03/12/2026 14:13 | [df0d8ef](https://github.com/Chirimingo/algorithm-challenge/commit/df0d8efb56a9429ade2a93c0e8ba486d356fab07) |
