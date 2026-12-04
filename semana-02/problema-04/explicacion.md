@@ -48,7 +48,7 @@ La principal dificultad fue entender que el sentido alterna por columna, no por 
 
 - **Resultado Accepted:** 84 / 84 casos de prueba aprobados. Runtime 132 ms, memoria 73.68 MB.
 - **Fecha y hora del Accepted:** 3 de diciembre de 2026, 22:30 (hora de Guatemala, UTC-6).
-- **Enlace del envío:** pendiente (agrégalo desde la pestaña Submissions).
+- **Enlace del envío:** https://leetcode.com/problems/snail-traversal/submissions/2209047348/
 - **Capturas:** `evidencias/accepted.png` (resultado, usuario MarcoSamayoa y código del envío).
 - **Commit de la solución:** `f6ecb099124429f4ca374772a1f62bd7d7ccca10` (https://github.com/Chirimingo/algorithm-challenge/commit/f6ecb099124429f4ca374772a1f62bd7d7ccca10)
 - **Fecha y hora del commit:** 3 de diciembre de 2026, 22:38:49 (hora de Guatemala, UTC-6).

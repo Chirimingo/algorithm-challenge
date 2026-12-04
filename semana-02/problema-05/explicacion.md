@@ -46,7 +46,7 @@ La principal dificultad fue entender que la profundidad se cuenta desde el arreg
 
 - **Resultado Accepted:** casos de prueba aprobados según la captura (reemplazar con el número real).
 - **Fecha y hora del Accepted:** pendiente (hora exacta de la pestaña Submissions).
-- **Enlace del envío:** pendiente (agrégalo desde la pestaña Submissions).
+- **Fecha y hora del Accepted:** 3 de diciembre de 2026, 22:45 (hora de Guatemala, UTC-6).
 - **Capturas:** `evidencias/accepted.png` (resultado y usuario MarcoSamayoa).
 - **Commit de la solución:** `b6cba0c33fc5a8502603393d1831d106d539c642` (https://github.com/Chirimingo/algorithm-challenge/commit/b6cba0c33fc5a8502603393d1831d106d539c642)
 - **Fecha y hora del commit:** 3 de diciembre de 2026, 23:03:06 (hora de Guatemala, UTC-6).

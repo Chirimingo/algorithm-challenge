@@ -46,7 +46,7 @@ La principal dificultad fue decidir cómo construir la clave de la caché. Con a
 
 - **Resultado Accepted:** 20 / 20 casos de prueba aprobados. Runtime 247 ms, memoria 114.25 MB.
 - **Fecha y hora del Accepted:** 3 de diciembre de 2026, 22:13 (hora de Guatemala, UTC-6).
-- **Enlace del envío:** pendiente (agrégalo desde la pestaña Submissions).
+- **Enlace del envío:** https://leetcode.com/problems/memoize/submissions/2209036927/
 - **Capturas:** `evidencias/accepted.png` (resultado, usuario MarcoSamayoa y código del envío).
 - **Commit de la solución:** `10935a17531b25b62fa95a5cdc751728f422be61` (https://github.com/Chirimingo/algorithm-challenge/commit/10935a17531b25b62fa95a5cdc751728f422be61)
 - **Fecha y hora del commit:** 3 de diciembre de 2026, 22:16:46 (hora de Guatemala, UTC-6).
