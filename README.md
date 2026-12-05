@@ -5,7 +5,13 @@
 - **Perfil de LeetCode:** https://leetcode.com/u/NqzqmGq2qu/
 - **Repositorio:** https://github.com/Chirimingo/algorithm-challenge
 
-## Resoluciones
+## Nota sobre el cumplimiento de fechas
+
+Reconozco que no leí las instrucciones completas del proyecto antes de empezar, y por eso no completé los cinco problemas de la semana 1 dentro de su ventana (21/11 al 28/11/2026). Los cinco problemas de la semana 2 sí fueron resueltos y registrados dentro de su ventana (29/11 al 05/12/2026), con commits independientes por problema.
+
+Entiendo que, según el reglamento, los problemas de la semana 1 no se pueden compensar. Por eso no los presento como parte de esa semana. Si el docente considera que puedo recibir algún crédito parcial por el trabajo realizado, lo agradeceré; si no, acepto la calificación según el reglamento.
+
+Los problemas adicionales que resuelva después del cierre de la semana 2 se registrarán con su fecha real en una carpeta aparte (`extra/`) y no se contarán como parte de las semanas 1 o 2.
 
 ## Resoluciones
 
