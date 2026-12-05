@@ -22,3 +22,15 @@ Los problemas adicionales que resuelva después del cierre de la semana 2 se reg
 | 2 | 03 | 2623. Memoize | Medium | https://leetcode.com/problems/memoize/ | https://leetcode.com/problems/memoize/submissions/2209036927/ | 03/12/2026 22:13 | [10935a1](https://github.com/Chirimingo/algorithm-challenge/commit/10935a17531b25b62fa95a5cdc751728f422be61) |
 | 2 | 04 | 2624. Snail Traversal | Medium | https://leetcode.com/problems/snail-traversal/ | https://leetcode.com/problems/snail-traversal/submissions/2209047348/ | 03/12/2026 22:30 | [f6ecb09](https://github.com/Chirimingo/algorithm-challenge/commit/f6ecb099124429f4ca374772a1f62bd7d7ccca10) |
 | 2 | 05 | 2625. Flatten Deeply Nested Array | Medium | https://leetcode.com/problems/flatten-deeply-nested-array/ | https://leetcode.com/problems/flatten-deeply-nested-array/submissions/2209057565/ | 03/12/2026 22:45 | [b6cba0c](https://github.com/Chirimingo/algorithm-challenge/commit/b6cba0c33fc5a8502603393d1831d106d539c642) |
+
+## Práctica extra (posterior al cierre de la semana 1)
+
+Estos problemas se resolvieron el 04/12/2026, después del cierre de la semana 2. No cuentan para las semanas 1 o 2. Están en la carpeta `extra/` con su fecha real.
+
+| Nº | Problema | Dificultad | Enlace al problema | Envío Accepted | Fecha de resolución |
+|---|---|---|---|---|---|
+| extra-01 | 2627. Debounce | Medium | https://leetcode.com/problems/debounce/ | https://leetcode.com/problems/debounce/submissions/2209649897/ | 04/12/2026 18:50 |
+| extra-02 | 2631. Group By | Medium | https://leetcode.com/problems/group-by/ | https://leetcode.com/problems/group-by/submissions/2209651064/ | 04/12/2026 18:56 |
+| extra-03 | 2637. Promise Time Limit | Medium | https://leetcode.com/problems/promise-time-limit/ | https://leetcode.com/problems/promise-time-limit/submissions/2209651715/ | 04/12/2026 18:59 |
+| extra-04 | 2649. Nested Array Generator | Medium | https://leetcode.com/problems/nested-array-generator/ | https://leetcode.com/problems/nested-array-generator/submissions/2209652422/ | 04/12/2026 19:03 |
+| extra-05 | 2693. Call Function with Custom Context | Medium | https://leetcode.com/problems/call-function-with-custom-context/ | https://leetcode.com/problems/call-function-with-custom-context/submissions/2209652915/ | 04/12/2026 19:05 |
